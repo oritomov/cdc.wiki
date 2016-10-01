@@ -16,7 +16,7 @@ _todo:_ make it permanent (at /etc/rc.local)
 
 `mkdir -p ~/.mpd/playlists`
 
-`touch ~/.mpd/{mpd.db,mpd.log,mpd.pid,mpdstate}`
+`touch ~/.mpd/{mpd.db,mpd.log,mpd.pid,mpd.state}`
 
 `gunzip -c /usr/share/doc/mpd/examples/mpdconf.example.gz > ~/.mpd/mpd.conf`
 
@@ -27,7 +27,7 @@ _todo:_ make it permanent (at /etc/rc.local)
 	db_file                "/home/pi/.mpd/mpd.db"
 	log_file               "/home/pi/.mpd/mpd.log"
 	pid_file               "/home/pi/.mpd/mpd.pid"
-	state_file             "/home/pi/.mpd/mpdstate"
+	state_file             "/home/pi/.mpd/mpd.state"
 	....
 	audio_output {
 		type            "alsa"
