@@ -16,4 +16,4 @@ download [pyusb-1.0.0](https://sourceforge.net/projects/pyusb/)
 
 `sudo python setup.py install`
 
-`sudo apt-get install python-usb python3-usb`
+`sudo apt-get install python-usb`
