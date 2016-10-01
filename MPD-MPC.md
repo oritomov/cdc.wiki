@@ -24,7 +24,7 @@ _todo:_ make it permanent (at /etc/rc.local)
 
 	music_directory        "/mnt/usb/mp3"
 	playlist_directory     "/home/pi/.mpd/playlists"
-	db_file                "/home/pi/.mpd/database"
+	db_file                "/home/pi/.mpd/mpd.db"
 	log_file               "/home/pi/.mpd/mpd.log"
 	pid_file               "/home/pi/.mpd/mpd.pid"
 	state_file             "/home/pi/.mpd/mpdstate"
