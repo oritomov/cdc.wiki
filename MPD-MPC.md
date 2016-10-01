@@ -22,21 +22,21 @@ _todo:_ make it permanent (at /etc/rc.local)
 
 `nano .mpd/mpd.conf`
 
-`music_directory        "/mnt/usb/mp3"`
-`playlist_directory     "/home/pi/.mpd/playlists"`
-`db_file            "/home/pi/.mpd/database"`
-`log_file        "/home/pi/.mpd/mpd.log"`
-`pid_file        "/home/pi/.mpd/mpd.pid"`
-`state_file        "/home/pi/.mpd/mpdstate"`
-`....`
-`audio_output {`
-	`type		"alsa"`
-	`name		"My ALSA Device"`
-	`device		"hw:0,0"	# optional`
-	`mixer_type      "hardware"	# optional`
-`##	mixer_device	"default"	# optional`
-`##	mixer_control	"PCM"		# optional`
-`##	mixer_index	"0"		# optional`
-`}`
+	music_directory        "/mnt/usb/mp3"
+	playlist_directory     "/home/pi/.mpd/playlists"
+	db_file                "/home/pi/.mpd/database"
+	log_file               "/home/pi/.mpd/mpd.log"
+	pid_file               "/home/pi/.mpd/mpd.pid"
+	state_file             "/home/pi/.mpd/mpdstate"
+	....
+	audio_output {
+		type            "alsa"
+		name            "My ALSA Device"
+		device          "hw:0,0"        # optional
+		mixer_type      "hardware"      # optional
+	##	mixer_device    "default"       # optional
+	##	mixer_control   "PCM"           # optional
+	##	mixer_index     "0"             # optional
+	}
 
 `mpd /home/pi/.mpd/mpd.conf`
