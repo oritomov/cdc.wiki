@@ -4,4 +4,6 @@
 
 	...
 	update-rc.d mpd disable
-	python /home/pi/cdc.py&
+	service mpd stop
+	cd /home/pi
+	python cdc.py&
