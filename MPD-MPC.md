@@ -40,5 +40,3 @@ _todo:_ make it permanent (at /etc/rc.local)
 	}
 
 `sudo mpd /home/pi/.mpd/mpd.conf`
-
-'mpc ls'
