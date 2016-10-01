@@ -39,4 +39,6 @@ _todo:_ make it permanent (at /etc/rc.local)
 	##	mixer_index     "0"             # optional
 	}
 
-`mpd /home/pi/.mpd/mpd.conf`
+`sudo mpd /home/pi/.mpd/mpd.conf`
+
+'mpc ls'
