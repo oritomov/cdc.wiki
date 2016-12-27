@@ -3,4 +3,5 @@
 * [[USB]]
 * [[MPD/MPC]]
 * [[UART serial]]
+* [[Bluetooth]]
 * [[Boot]]
