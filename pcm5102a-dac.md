@@ -1,5 +1,6 @@
 see [HiFiBerry Configuring Linux 4.x or higher](https://support.hifiberry.com/hc/en-us/articles/205377651-Configuring-Linux-4-x-or-higher)
 
+![](https://camo.githubusercontent.com/6ba7d881f6d29e904515129e1f432817c0aa87b8/687474703a2f2f692e696d6775722e636f6d2f664d38315a67492e6a7067)
 
 `sudo nano /boot/config.txt`
 
