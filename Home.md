@@ -5,5 +5,4 @@
 * [[UART serial]]
 * [[Bluetooth]]
 * [[Boot]]
-
 * [[pcm5102a dac]]
