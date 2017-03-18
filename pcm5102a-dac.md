@@ -33,13 +33,12 @@ As seen from the back of the board:
 `sudo nano /boot/config.txt`
 
 	#dtparam=audio=on
-	#dtparam=i2c_arm=on
-	#dtparam=i2s=on
+
 	dtoverlay=hifiberry-dac
 
 `sudo nano /etc/modules`
 
-	#snd_bcm2835
+	#snd_bcm2835	# comment out this line to disable onboard audio
 	snd_soc_bcm2708
 	snd_soc_bcm2708_i2s
 	bcm2708_dmaengine
