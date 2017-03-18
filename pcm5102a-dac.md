@@ -39,11 +39,6 @@ As seen from the back of the board:
 `sudo nano /etc/modules`
 
 	#snd_bcm2835	# comment out this line to disable onboard audio
-	snd_soc_bcm2708
-	snd_soc_bcm2708_i2s
-	bcm2708_dmaengine
-	snd_soc_pcm5102a
-	snd_soc_hifiberry_dac
 
 `sudo nano /etc/asound.conf`
 
