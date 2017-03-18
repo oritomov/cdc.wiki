@@ -48,3 +48,9 @@ _todo:_ make it permanent (at /etc/rc.local)
 `mpc clear`
 
 `mpc ls`
+
+`mpc listall "directory 1" | mpc add`
+
+`mpc volume 100`
+
+`mpc play'
