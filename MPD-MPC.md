@@ -45,4 +45,6 @@ _todo:_ make it permanent (at /etc/rc.local)
 
 `mpc update`
 
+`mpc clear`
+
 `mpc ls`
