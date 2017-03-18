@@ -39,4 +39,4 @@ _todo:_ make it permanent (at /etc/rc.local)
 	##	mixer_index     "0"             # optional
 	}
 
-`sudo mpd /home/pi/.mpd/mpd.conf`
+`mpd /home/pi/.mpd/mpd.conf`
