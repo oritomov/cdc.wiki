@@ -41,6 +41,6 @@ _todo:_ make it permanent (at /etc/rc.local)
 
 `mpd /home/pi/.mpd/mpd.conf`
 
-'mpc update'
+`mpc update`
 
-'mpc ls'
+`mpc ls`
