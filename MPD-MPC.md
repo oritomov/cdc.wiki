@@ -39,6 +39,8 @@ _todo:_ make it permanent (at /etc/rc.local)
 	##	mixer_index     "0"             # optional
 	}
 
+`sudo service mpd stop`
+
 `mpd /home/pi/.mpd/mpd.conf`
 
 `mpc update`
