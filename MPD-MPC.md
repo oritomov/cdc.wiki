@@ -55,4 +55,4 @@ _todo:_ make it permanent (at /etc/rc.local)
 
 `mpc volume 100`
 
-`mpc play'
+`mpc play`
