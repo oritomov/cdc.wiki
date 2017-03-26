@@ -20,3 +20,5 @@
 	wlan0     Link encap:Ethernet  HWaddr 00:0f:60:0c:46:30
 	          inet addr:192.168.1.106  Bcast:192.168.1.255  Mask:255.255.255.0
 	...
+
+[Hotspot](http://elinux.org/RPI-Wireless-Hotspot)
