@@ -5,6 +5,7 @@
 * [[MPD/MPC]]
 * [[UART serial]]
 * [[Boot]]
+* [[WiFi]]
 
 # Unistalled yet
 [Bluetooth](https://www.raspberrypi.org/learning/robo-butler/bluetooth-setup/)
