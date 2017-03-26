@@ -13,3 +13,5 @@
 	        ssid="SSID"
 	        psk="PASSWORD"
 	}
+
+`sudo ifconfig`
