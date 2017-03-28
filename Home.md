@@ -8,4 +8,4 @@
 * [[WiFi]]
 
 # Unistalled yet
-[Bluetooth](https://www.raspberrypi.org/learning/robo-butler/bluetooth-setup/)
+[Bluetooth](http://www.instructables.com/id/Turn-your-Raspberry-Pi-into-a-Portable-Bluetooth-A/)
