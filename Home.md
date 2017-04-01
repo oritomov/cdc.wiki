@@ -1,9 +1,9 @@
 # Install Raspberry Pi
 * [[Disk Image]]
 * [[USB]]
-* [[PCM5102A DAC]]
-* [[MPD/MPC]]
 * [[UART serial]]
+* [[MPD/MPC]]
+* [[PCM5102A DAC]]
 * [[Boot]]
 * [[WiFi]]
 
