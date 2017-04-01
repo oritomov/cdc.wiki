@@ -22,7 +22,7 @@ _todo:_ make it permanent (at /etc/rc.local)
 
 `nano .mpd/mpd.conf`
 
-	music_directory        "/mnt/usb/mp3"
+	music_directory        "/mnt/usb/music"
 	playlist_directory     "/home/pi/.mpd/playlists"
 	db_file                "/home/pi/.mpd/mpd.db"
 	log_file               "/home/pi/.mpd/mpd.log"
