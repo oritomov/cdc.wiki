@@ -5,7 +5,5 @@
 * [[MPD/MPC]]
 * [[PCM5102A DAC]]
 * [[Boot]]
+* [[Bluetooth]]
 * [[WiFi]]
-
-# Unistalled yet
-[Bluetooth](http://www.instructables.com/id/Turn-your-Raspberry-Pi-into-a-Portable-Bluetooth-A/)
