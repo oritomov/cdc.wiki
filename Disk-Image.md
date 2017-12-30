@@ -1,5 +1,5 @@
 # Disk Image
-download and install Raspbian Jessie Lite from [raspberrypi.org](https://www.raspberrypi.org/downloads/raspbian/)
+download and install Raspbian Lite from [raspberrypi.org](https://www.raspberrypi.org/downloads/raspbian/)
 
 `sudo apt-get update`
 
