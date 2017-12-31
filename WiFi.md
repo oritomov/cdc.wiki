@@ -33,44 +33,42 @@
 ### Source
 NB! not yet
 
+`sudo apt-get install bc`
+
 (https://elinux.org/RPi_Kernel_Compilation#Get_the_kernel_source)
 
-Download [rpi-4.9.y](https://github.com/raspberrypi/linux/archive/rpi-4.9.y.tar.gz)
-
-Move in `/usr/src`
-
-`sudo mv linux-rpi-4.9.y.tar.gz /usr/src`
-
-Extract
+Download 
 
 `cd /usr/src/`
 
-`sudo tar -xzfv linux-rpi-4.9.y.tar.gz`
-
-`sudo mv linux-rpi-4.9.y 4.9.y`
+`sudo git clone --depth 1 git://github.com/raspberrypi/linux.git /usr/src/linux`
 
 create the link
 
-`sudo rm /lib/modules/4.9.35+/build`
+`sudo rm /lib/modules/4.9.59+/build`
 
-`sudo rm /lib/modules/4.9.35+/src`
+`sudo rm /lib/modules/4.9.59+/src`
 
-`sudo ln -s /usr/src/4.9.y /lib/modules/4.9.35+/build`
+`sudo ln -s /usr/src/linux /lib/modules/4.9.59+/build`
 
-`sudo ln -s /usr/src/4.9.y /lib/modules/4.9.35+/src`
+`sudo ln -s /usr/src/linux /lib/modules/4.9.59+/src`
 
 include the current kernel config
 
 `sudo modprobe configs`
 
-`sudo cp /proc/config.gz /usr/src/4.9.y/`
+`sudo cp /proc/config.gz /usr/src/linux`
 
-`cd /usr/src/4.9.y`
+`cd /usr/src/linux`
 
 `sudo gunzip config.gz`
 
 `sudo mv config .config`
 
-sudo apt-get install bc
+Pre-things
 
-sudo make prepare
+`sudo make prepare`
+
+`sudo make scripts`
+
+`sudo make modules`
