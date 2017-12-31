@@ -33,3 +33,7 @@ place
 just above
 
 	iface wlan0 inet static
+
+`sudo nano /etc/rc.local`
+
+	iptables-restore -c < /etc/iptables.ipv4.nat
