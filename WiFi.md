@@ -24,6 +24,11 @@
 ### Hotspot
 [Hotspot](http://elinux.org/RPI-Wireless-Hotspot)
 
+`sudo nano /etc/rc.local`
+
+	ifconfig wlan0 192.168.2.1
+	service udhcpd restart
+
 ### Panda PAU03 
 
 [Manual](http://www.pandawireless.com/download/PWUsersManual4Linux_v1.0s.pdf)
