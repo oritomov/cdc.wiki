@@ -24,56 +24,12 @@
 ### Hotspot
 [Hotspot](http://elinux.org/RPI-Wireless-Hotspot)
 
-`sudo nano /etc/rc.local`
+`sudo nano /etc/network/interfaces`
 
-	ifconfig wlan0 192.168.2.1
-	service udhcpd restart
+place
 
-### Panda PAU03 
+	auto wlan0
 
-[Manual](http://www.pandawireless.com/download/PWUsersManual4Linux_v1.0s.pdf)
+just above
 
-[Driver](http://www.pandawireless.com/Drivers%20|%20Panda%20Wireless.html)
-
-### Source
-NB! not yet
-
-`sudo apt-get install bc`
-
-(https://elinux.org/RPi_Kernel_Compilation#Get_the_kernel_source)
-
-Download 
-
-`cd /usr/src/`
-
-`sudo git clone --depth 1 git://github.com/raspberrypi/linux.git /usr/src/linux`
-
-create the link
-
-`sudo rm /lib/modules/4.9.59+/build`
-
-`sudo rm /lib/modules/4.9.59+/src`
-
-`sudo ln -s /usr/src/linux /lib/modules/4.9.59+/build`
-
-`sudo ln -s /usr/src/linux /lib/modules/4.9.59+/src`
-
-include the current kernel config
-
-`sudo modprobe configs`
-
-`sudo cp /proc/config.gz /usr/src/linux`
-
-`cd /usr/src/linux`
-
-`sudo gunzip config.gz`
-
-`sudo mv config .config`
-
-Pre-things
-
-`sudo make prepare`
-
-`sudo make scripts`
-
-`sudo make modules`
+	iface wlan0 inet static
