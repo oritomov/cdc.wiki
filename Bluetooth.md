@@ -4,7 +4,7 @@
 
 `sudo apt-get install -y connman`
 
-`sudo apt-get install -y python-gobject python-smbus`
+`sudo apt-get install -y python-gobject python-smbus python-dbus`
 
 ### Audio Configuration
 Enable and load the sound module:
