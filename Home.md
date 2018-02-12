@@ -7,3 +7,4 @@
 * [[Boot]]
 * [[Bluetooth]]
 * [[WiFi]]
+* [[RTC]]
